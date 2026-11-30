@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="@ViewData["Description"]" />
+    <meta name="theme-color" content="#f6f5ef" />
+    <title>@ViewData["Title"] | Ourshops</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/Ourshops.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg container" aria-label="Main navigation">
+            <a class="navbar-brand brand-lockup" asp-area="" asp-controller="Home" asp-action="Index" aria-label="Ourshops home">
+                <span class="brand-symbol" aria-hidden="true">o</span><span>ourshops<span class="brand-period">.</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavigation">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#vision">Our vision</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#what-we-do">What we do</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#how-it-works">How it works</a></li>
+                </ul>
+                <a class="btn btn-nav" href="#contact">Let’s talk <span aria-hidden="true">&#8599;</span></a>
+            </div>
+        </nav>
+    </header>
+    <main id="main-content" role="main">
+        @RenderBody()
+    </main>
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <a class="brand-lockup footer-brand" asp-area="" asp-controller="Home" asp-action="Index" aria-label="Ourshops home"><span class="brand-symbol" aria-hidden="true">o</span><span>ourshops<span class="brand-period">.</span></span></a>
+            <p>Business made easy. <span>Commerce that feels a little more human.</span></p>
+            <a class="footer-back-top" href="#home">Back to top <span aria-hidden="true">&#8593;</span></a>
+        </div>
+        <div class="container footer-bottom"><span>&copy; @DateTime.Now.Year Ourshops. Made for the people behind every business.</span><a href="https://directory.ourshops.in/">Explore Ourshops Directory <span aria-hidden="true">&#8599;</span></a></div>
+    </footer>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
