@@ -1076,6 +1076,313 @@ a {
   }
 }
 
+.calculator-nav-link {
+  color: var(--green) !important;
+  font-weight: 650;
+}
+
+.calculator-nav-link::before {
+  margin-right: 0.35rem;
+  color: var(--orange);
+  content: "✳";
+}
+
+.gst-page {
+  min-height: 65vh;
+  padding: 3.5rem 0 6rem;
+}
+
+.gst-heading {
+  max-width: 46rem;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.gst-heading .section-label {
+  margin-bottom: 0.75rem;
+}
+
+.gst-heading h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 650;
+  letter-spacing: -0.07em;
+}
+
+.gst-heading p {
+  max-width: 39rem;
+  margin: 1rem auto 0;
+  color: #647068;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.gst-calculator-card {
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid rgba(23, 47, 41, 0.1);
+  border-radius: 0.65rem;
+  background: #fffefa;
+  box-shadow: 0 20px 60px rgba(30, 55, 45, 0.08);
+}
+
+.gst-calculator-form {
+  padding: 2rem;
+}
+
+.gst-form-heading {
+  margin-bottom: 1.5rem;
+}
+
+.gst-form-heading h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 650;
+  letter-spacing: -0.03em;
+}
+
+.gst-form-heading p {
+  margin: 0.4rem 0 0;
+  color: #747c73;
+  font-size: 0.84rem;
+}
+
+.gst-calculator-form .form-label,
+.gst-calculator-form legend {
+  margin-bottom: 0.55rem;
+  color: #35463d;
+  font-size: 0.82rem;
+  font-weight: 650;
+}
+
+.gst-calculator-form .form-control,
+.gst-calculator-form .form-select {
+  min-height: 3rem;
+  border-color: #dce1d8;
+  border-radius: 0.4rem;
+  color: var(--ink);
+  background-color: #fff;
+  font-size: 0.9rem;
+}
+
+.gst-calculator-form .form-control:focus,
+.gst-calculator-form .form-select:focus {
+  border-color: #7c9a7f;
+  box-shadow: 0 0 0 0.2rem rgba(33, 72, 61, 0.12);
+}
+
+.gst-input-group .input-group-text {
+  border-color: #dce1d8;
+  color: #5d6e62;
+  background: #f3f5ef;
+}
+
+.gst-input-group .form-control {
+  border-left: 0;
+}
+
+.gst-input-help {
+  display: block;
+  margin-top: 0.4rem;
+  color: #7c847a;
+  font-size: 0.72rem;
+}
+
+.gst-radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.gst-radio-option {
+  position: relative;
+  display: flex;
+  min-width: 9.5rem;
+  flex: 1 1 9rem;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.85rem;
+  border: 1px solid #dce1d8;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+
+.gst-radio-option:has(input:checked) {
+  border-color: var(--green);
+  background: #f2f5ee;
+}
+
+.gst-radio-option input {
+  margin-top: 0.2rem;
+  accent-color: var(--green);
+}
+
+.gst-radio-option strong,
+.gst-radio-option small {
+  display: block;
+}
+
+.gst-radio-option strong {
+  font-size: 0.8rem;
+  font-weight: 650;
+}
+
+.gst-radio-option small {
+  margin-top: 0.2rem;
+  color: #778078;
+  font-size: 0.69rem;
+  line-height: 1.4;
+}
+
+.gst-form-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.gst-form-actions .btn {
+  min-height: 2.8rem;
+  padding: 0.7rem 1.25rem;
+  border-radius: 2rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.gst-reset-button {
+  color: #68736a;
+}
+
+.gst-error {
+  margin: 1rem 0 0;
+  color: #a63e2e;
+  font-size: 0.82rem;
+}
+
+.gst-results {
+  height: 100%;
+  min-height: 100%;
+  padding: 2rem;
+  color: #f7f6f0;
+  background: var(--green-deep);
+}
+
+.gst-results-heading {
+  margin-bottom: 1.7rem;
+}
+
+.gst-results-heading .section-label {
+  color: #c5d0ad;
+}
+
+.gst-results-heading h2 {
+  margin: 0.55rem 0 0;
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.gst-result-total {
+  padding: 1.1rem 0 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.gst-result-total span,
+.gst-result-line span {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.78rem;
+}
+
+.gst-result-total output {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.05em;
+}
+
+.gst-result-breakdown {
+  padding-top: 0.8rem;
+}
+
+.gst-result-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0;
+}
+
+.gst-result-line output {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.gst-result-line-total {
+  margin-top: 0.3rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.gst-result-note {
+  margin: 1.25rem 0 0;
+  color: rgba(255, 255, 255, 0.57);
+  font-size: 0.7rem;
+  line-height: 1.55;
+}
+
+.gst-explainer {
+  max-width: 1000px;
+  margin: 2.5rem auto 0;
+}
+
+.gst-explainer h2 {
+  margin: 0 0 1rem;
+  font-size: 1.35rem;
+  font-weight: 650;
+  letter-spacing: -0.04em;
+}
+
+.gst-explainer p {
+  max-width: 49rem;
+  margin: 0;
+  color: #68736a;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 991.98px) {
+  .gst-page {
+    padding-top: 2.5rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .gst-page {
+    padding: 2rem 0 4rem;
+  }
+
+  .gst-heading {
+    margin-bottom: 1.7rem;
+    text-align: left;
+  }
+
+  .gst-calculator-form,
+  .gst-results {
+    padding: 1.35rem;
+  }
+
+  .gst-results {
+    min-height: auto;
+  }
+
+  .gst-radio-option {
+    min-width: 100%;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

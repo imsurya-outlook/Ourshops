@@ -1,0 +1,129 @@
+﻿@{
+    ViewData["Title"] = "Free GST Calculator";
+    ViewData["Description"] = "Calculate GST-inclusive or GST-exclusive prices in India. See taxable value, GST amount, CGST, SGST and IGST instantly with the free Ourshops GST calculator.";
+}
+
+<section class="gst-page">
+    <div class="container">
+        <header class="gst-heading">
+            <span class="section-label">A FREE TOOL FOR YOUR BUSINESS</span>
+            <h1>GST calculator</h1>
+            <p>Work out GST on a price in seconds. Choose whether your amount includes GST, select a rate and see the tax breakdown.</p>
+        </header>
+
+        <div class="gst-calculator-card">
+            <div class="row g-0">
+                <div class="col-lg-7">
+                    <form id="gstCalculatorForm" class="gst-calculator-form" novalidate>
+                        <div class="gst-form-heading">
+                            <h2>Enter your transaction details</h2>
+                            <p>All calculations are performed in your browser.</p>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label" for="gstAmount">Amount</label>
+                            <div class="input-group gst-input-group">
+                                <span class="input-group-text" aria-hidden="true">&#8377;</span>
+                                <input class="form-control" id="gstAmount" name="amount" type="number" min="0" max="999999999999.99" step="any" inputmode="decimal" placeholder="e.g. 10,000" aria-describedby="gstAmountHelp gstError" required />
+                            </div>
+                            <small class="gst-input-help" id="gstAmountHelp">Enter the transaction amount in Indian rupees.</small>
+                        </div>
+
+                        <fieldset class="mb-4">
+                            <legend>Price type</legend>
+                            <div class="gst-radio-group">
+                                <label class="gst-radio-option">
+                                    <input type="radio" name="priceType" value="exclusive" checked />
+                                    <span><strong>Tax exclusive</strong><small>Add GST to this amount</small></span>
+                                </label>
+                                <label class="gst-radio-option">
+                                    <input type="radio" name="priceType" value="inclusive" />
+                                    <span><strong>Tax inclusive</strong><small>GST is already included</small></span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-sm-6">
+                                <label class="form-label" for="gstRate">GST rate</label>
+                                <select class="form-select" id="gstRate" name="rate">
+                                    <option value="0">0%</option>
+                                    <option value="0.1">0.1%</option>
+                                    <option value="0.25">0.25%</option>
+                                    <option value="1">1%</option>
+                                    <option value="1.5">1.5%</option>
+                                    <option value="3">3%</option>
+                                    <option value="5" selected>5%</option>
+                                    <option value="6">6%</option>
+                                    <option value="7.5">7.5%</option>
+                                    <option value="12">12%</option>
+                                    <option value="18">18%</option>
+                                    <option value="28">28%</option>
+                                    <option value="custom">Custom rate</option>
+                                </select>
+                            </div>
+                            <div class="col-sm-6" id="customRateField" hidden>
+                                <label class="form-label" for="customRate">Custom rate</label>
+                                <div class="input-group gst-input-group">
+                                    <input class="form-control" id="customRate" name="customRate" type="number" min="0" max="100" step="any" inputmode="decimal" placeholder="e.g. 18" disabled />
+                                    <span class="input-group-text">%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <fieldset class="mb-3">
+                            <legend>Transaction type</legend>
+                            <div class="gst-radio-group">
+                                <label class="gst-radio-option">
+                                    <input type="radio" name="supplyType" value="intra" checked />
+                                    <span><strong>Intra-state</strong><small>Split GST into CGST + SGST</small></span>
+                                </label>
+                                <label class="gst-radio-option">
+                                    <input type="radio" name="supplyType" value="inter" />
+                                    <span><strong>Inter-state</strong><small>Apply the full rate as IGST</small></span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <p class="gst-error" id="gstError" role="alert" hidden></p>
+                        <div class="gst-form-actions">
+                            <button class="btn btn-primary" type="submit">Calculate GST <span aria-hidden="true">&#8594;</span></button>
+                            <button class="btn btn-link gst-reset-button" type="reset">Reset</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="col-lg-5">
+                    <section class="gst-results" aria-labelledby="gstResultsHeading" aria-live="polite" aria-atomic="true">
+                        <div class="gst-results-heading">
+                            <span class="section-label">YOUR BREAKDOWN</span>
+                            <h2 id="gstResultsHeading">Calculation results</h2>
+                        </div>
+                        <div class="gst-result-total">
+                            <span>Total amount</span>
+                            <output id="totalAmount" for="gstAmount">&#8377; —</output>
+                        </div>
+                        <div class="gst-result-breakdown">
+                            <div class="gst-result-line"><span>Taxable amount</span><output id="taxableAmount">&#8377; —</output></div>
+                            <div class="gst-result-line"><span id="gstAmountLabel">GST amount</span><output id="gstAmountResult">&#8377; —</output></div>
+                            <div class="gst-result-line" id="cgstRow" hidden><span>CGST</span><output id="cgstAmount">&#8377; —</output></div>
+                            <div class="gst-result-line" id="sgstRow" hidden><span>SGST</span><output id="sgstAmount">&#8377; —</output></div>
+                            <div class="gst-result-line" id="igstRow" hidden><span>IGST</span><output id="igstAmount">&#8377; —</output></div>
+                            <div class="gst-result-line gst-result-line-total"><span>Applied GST rate</span><output id="appliedRate">—</output></div>
+                        </div>
+                        <p class="gst-result-note">Estimate for reference only. Confirm the applicable GST rate and tax treatment for your transaction with a qualified tax professional.</p>
+                    </section>
+                </div>
+            </div>
+        </div>
+
+        <section class="gst-explainer" aria-labelledby="gstExplainerHeading">
+            <h2 id="gstExplainerHeading">How the GST calculation works</h2>
+            <p>For a tax-exclusive price, GST is calculated on the entered taxable amount and added to the total. For a tax-inclusive price, the GST portion is extracted from the amount you enter. Intra-state supplies are shown as CGST and SGST; inter-state supplies are shown as IGST. This free calculator is a general estimate and does not replace professional tax advice.</p>
+        </section>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="~/js/gst-calculator.js" asp-append-version="true"></script>
+}
