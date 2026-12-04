@@ -1,22 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Projects\\Ourshops\\",
+  "WorkspaceRootPath": "C:\\Projects\\Crossingdirectory\\Ourshops\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\ourshops\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\ourshops\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\crossingdirectory\\ourshops\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\ourshops\\views\\home\\gstcalculator.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\crossingdirectory\\ourshops\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\crossingdirectory\\ourshops\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\crossingdirectory\\ourshops\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\crossingdirectory\\ourshops\\views\\home\\gstcalculator.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:views\\home\\gstcalculator.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\ourshops\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\crossingdirectory\\ourshops\\views\\home\\contactus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:views\\home\\contactus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,25 +34,49 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
+              "Title": "ContactUs.cshtml",
+              "DocumentMoniker": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Home\\ContactUs.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\ContactUs.cshtml",
+              "ToolTip": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Home\\ContactUs.cshtml",
+              "RelativeToolTip": "Views\\Home\\ContactUs.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T18:47:48.957Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T18:46:25.739Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "site.css",
-              "DocumentMoniker": "C:\\Projects\\Ourshops\\wwwroot\\css\\site.css",
+              "DocumentMoniker": "C:\\Projects\\Crossingdirectory\\Ourshops\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Projects\\Ourshops\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Projects\\Crossingdirectory\\Ourshops\\wwwroot\\css\\site.css",
               "RelativeToolTip": "wwwroot\\css\\site.css",
-              "ViewState": "AgIAAFYFAAAAAAAAAAAowGAFAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAMsFAAAAAAAAAAAmwGQFAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-12-04T13:08:39.634Z",
               "EditorCaption": "",
@@ -52,13 +84,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Projects\\Ourshops\\Views\\Shared\\_Layout.cshtml",
+              "DocumentMoniker": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Projects\\Ourshops\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAABAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-04T13:08:38.361Z",
               "EditorCaption": "",
@@ -66,27 +98,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "GstCalculator.cshtml",
-              "DocumentMoniker": "C:\\Projects\\Ourshops\\Views\\Home\\GstCalculator.cshtml",
+              "DocumentMoniker": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Home\\GstCalculator.cshtml",
               "RelativeDocumentMoniker": "Views\\Home\\GstCalculator.cshtml",
-              "ToolTip": "C:\\Projects\\Ourshops\\Views\\Home\\GstCalculator.cshtml",
+              "ToolTip": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Home\\GstCalculator.cshtml",
               "RelativeToolTip": "Views\\Home\\GstCalculator.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-04T13:08:36.919Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Projects\\Ourshops\\Controllers\\HomeController.cs",
+              "DocumentMoniker": "C:\\Projects\\Crossingdirectory\\Ourshops\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Projects\\Ourshops\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Projects\\Crossingdirectory\\Ourshops\\Controllers\\HomeController.cs",
               "RelativeToolTip": "Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T13:08:35.143Z",
               "EditorCaption": "",

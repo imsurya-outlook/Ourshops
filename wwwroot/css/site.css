@@ -1388,3 +1388,117 @@ a {
     scroll-behavior: auto;
   }
 }
+
+.contact-page {
+  min-height: 65vh;
+  padding: 4rem 0 6rem;
+}
+
+.contact-page-header {
+  max-width: 46rem;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.contact-page-header h1 {
+  margin: 0.8rem 0 0;
+  font-size: clamp(2.6rem, 5vw, 4.5rem);
+  font-weight: 600;
+  letter-spacing: -0.075em;
+  line-height: 1.05;
+}
+
+.contact-page-header p {
+  max-width: 39rem;
+  margin: 1.1rem auto 0;
+  color: #647068;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.contact-details-card {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 2.5rem;
+  border: 1px solid rgba(23, 47, 41, 0.1);
+  border-radius: 0.65rem;
+  background: #fffefa;
+  box-shadow: 0 20px 60px rgba(30, 55, 45, 0.08);
+}
+
+.contact-details-card h2 {
+  margin: 0 0 0.65rem;
+  font-size: 1.45rem;
+  font-weight: 650;
+  letter-spacing: -0.045em;
+}
+
+.contact-details-intro {
+  margin: 0 0 1.75rem;
+  color: #68736a;
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
+.contact-detail-link {
+  display: flex;
+  min-height: 5.25rem;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #e3e6dc;
+  border-radius: 0.45rem;
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.contact-detail-link:hover {
+  border-color: #9caf8e;
+  color: var(--green);
+  background: #f5f7ef;
+}
+
+.contact-detail-icon {
+  display: grid;
+  width: 2.65rem;
+  height: 2.65rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--green);
+  background: #e8eedb;
+  font-size: 1.15rem;
+}
+
+.contact-detail-copy small,
+.contact-detail-copy strong {
+  display: block;
+}
+
+.contact-detail-copy small {
+  margin-bottom: 0.2rem;
+  color: #747c73;
+  font-size: 0.72rem;
+}
+
+.contact-detail-copy strong {
+  font-size: 0.95rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 767.98px) {
+  .contact-page {
+    padding: 2.5rem 0 4rem;
+  }
+
+  .contact-page-header {
+    margin-bottom: 1.75rem;
+    text-align: left;
+  }
+
+  .contact-details-card {
+    padding: 1.5rem;
+  }
+}
