@@ -1,26 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Projects\\Crossingdirectory\\Ourshops\\",
+  "WorkspaceRootPath": "C:\\My Projects\\CodeRepos\\Ourshops\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\crossingdirectory\\ourshops\\views\\home\\contactus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:views\\home\\contactus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\my projects\\coderepos\\ourshops\\wwwroot\\privacypolicy.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:wwwroot\\privacypolicy.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\crossingdirectory\\ourshops\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\crossingdirectory\\ourshops\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\crossingdirectory\\ourshops\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\my projects\\coderepos\\ourshops\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\projects\\crossingdirectory\\ourshops\\wwwroot\\favicon.svg||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:wwwroot\\favicon.svg||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\my projects\\coderepos\\ourshops\\views\\home\\contactus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:views\\home\\contactus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|c:\\my projects\\coderepos\\ourshops\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{605461FF-205A-D14E-C10E-F1482EC42254}|Ourshops.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,27 +34,27 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "favicon.svg",
-              "DocumentMoniker": "C:\\Projects\\Crossingdirectory\\Ourshops\\wwwroot\\favicon.svg",
-              "RelativeDocumentMoniker": "wwwroot\\favicon.svg",
-              "ToolTip": "C:\\Projects\\Crossingdirectory\\Ourshops\\wwwroot\\favicon.svg",
-              "RelativeToolTip": "wwwroot\\favicon.svg",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-04T18:56:37.92Z",
+              "DocumentIndex": 0,
+              "Title": "privacypolicy.html",
+              "DocumentMoniker": "C:\\My Projects\\CodeRepos\\Ourshops\\wwwroot\\privacypolicy.html",
+              "RelativeDocumentMoniker": "wwwroot\\privacypolicy.html",
+              "ToolTip": "C:\\My Projects\\CodeRepos\\Ourshops\\wwwroot\\privacypolicy.html",
+              "RelativeToolTip": "wwwroot\\privacypolicy.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-06T06:55:51.32Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Shared\\_Layout.cshtml",
+              "DocumentMoniker": "C:\\My Projects\\CodeRepos\\Ourshops\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\My Projects\\CodeRepos\\Ourshops\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAcAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwDYAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-04T18:56:29.137Z",
               "EditorCaption": "",
@@ -66,42 +62,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "ContactUs.cshtml",
-              "DocumentMoniker": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Home\\ContactUs.cshtml",
+              "DocumentMoniker": "C:\\My Projects\\CodeRepos\\Ourshops\\Views\\Home\\ContactUs.cshtml",
               "RelativeDocumentMoniker": "Views\\Home\\ContactUs.cshtml",
-              "ToolTip": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Home\\ContactUs.cshtml",
+              "ToolTip": "C:\\My Projects\\CodeRepos\\Ourshops\\Views\\Home\\ContactUs.cshtml",
               "RelativeToolTip": "Views\\Home\\ContactUs.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-04T18:47:48.957Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Home\\Index.cshtml",
+              "DocumentMoniker": "C:\\My Projects\\CodeRepos\\Ourshops\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Projects\\Crossingdirectory\\Ourshops\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\My Projects\\CodeRepos\\Ourshops\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-04T18:46:25.739Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "site.css",
-              "DocumentMoniker": "C:\\Projects\\Crossingdirectory\\Ourshops\\wwwroot\\css\\site.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Projects\\Crossingdirectory\\Ourshops\\wwwroot\\css\\site.css",
-              "RelativeToolTip": "wwwroot\\css\\site.css",
-              "ViewState": "AgIAAMsFAAAAAAAAAAAmwGQFAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-12-04T13:08:39.634Z",
               "OwnerCaption": "%2"
             }
           ]
